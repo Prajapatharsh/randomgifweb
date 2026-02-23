@@ -1,0 +1,155 @@
+
+.App{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-image: radial-gradient(#ffffff 2.5px , transparent 2.5px);
+  background-size: 36px 36px;
+  background-position: 0 0,18px 18px;
+  background-color: #b1d2ff;
+  align-items: center;
+  position: relative;
+
+}
+
+
+.heading{
+  width: 97%;
+  background-color: white;
+  border-radius: 5px;
+  font-weight: bold;
+  
+}
+
+.container{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center ;
+  column-gap: 10px;
+  margin-top: 30px;
+ 
+}
+
+.img-c1{
+  width: 450px;
+ 
+  margin-top: 15px;
+}
+
+.random-container{
+  width: 50%;
+  background-color: rgb(175, 255, 55);
+  border-radius: 20px;
+  border: 2px solid rgb(70, 69, 69);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  column-gap: 5px;
+  margin-top: 15px;
+}
+
+.random-heading{
+  font-size: xx-large;
+  text-decoration: underline;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.random-button{
+  background-color: white;
+  width: 80%;
+  opacity: 85%;
+  border-radius: 5px;
+  border: 1px solid rgb(77, 75, 75);
+  padding-top: 7px;
+  padding-bottom: 7px;
+  font-size: large ;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+
+.spinner {
+   width: 56px;
+   height: 56px;
+   display: grid;
+   border: 4.5px solid #0000;
+   border-radius: 50%;
+   border-color: #dbdcef #0000;
+   animation: spinner-e04l1k 1s infinite linear;
+}
+
+.spinner::before,
+.spinner::after {
+   content: "";
+   grid-area: 1/1;
+   margin: 2.2px;
+   border: inherit;
+   border-radius: 50%;
+}
+
+.spinner::before {
+   border-color: #474bff #0000;
+   animation: inherit;
+   animation-duration: 0.5s;
+   animation-direction: reverse;
+}
+
+.spinner::after {
+   margin: 8.9px;
+}
+
+@keyframes spinner-e04l1k {
+   100% {
+      transform: rotate(1turn);
+   }
+}
+
+
+.tag-container{
+  width: 50%;
+  background-color: rgb(71, 188, 246);
+  border-radius: 20px;
+  border: 2px solid rgb(70, 69, 69);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  column-gap: 5px;
+  margin-top: 15px;
+}
+
+.tag-heading{
+  font-size: xx-large;
+  text-decoration: underline;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.tag-button{
+  background-color: white;
+  width: 80%;
+  opacity: 85%;
+  border-radius: 5px;
+  border: 1px solid rgb(77, 75, 75);
+  padding-top: 7px;
+  padding-bottom: 7px;
+  font-size: large ;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+.tag-input{
+   background-color: white;
+  width: 80%;
+  opacity: 85%;
+  border-radius: 5px;
+  border: 1px solid rgb(77, 75, 75);
+  padding-top: 7px;
+  padding-bottom: 7px;
+  font-size: large ;
+  margin-top: 15px;
+  margin-bottom: 20px;
+   text-align: center;
+}
